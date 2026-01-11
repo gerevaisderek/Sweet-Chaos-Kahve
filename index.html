@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWEET SAMO - Candy Expressionism</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rock+Salt&family=Special+Elite&display=swap" rel="stylesheet">
+
+<style>
+  /* SOFT BASQUIAT STYLE - CANDY EDITION */
+  body {
+    background-color: #a2d2ff; /* Tatlı Toz Mavi */
+    background-image: url('https://www.transparenttextures.com/patterns/handmade-paper.avif'); /* Hafif kağıt dokusu */
+    font-family: 'Special Elite', cursive;
+    color: #2b2d42;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Permanent Marker', cursive !important;
+    text-transform: uppercase;
+  }
+
+  /* Yumuşatılmış Basquiat Kartı */
+  .basquiat-card {
+    background: #ffffff;
+    border: 4px solid #ffafcc; /* Şeker Pembe Çerçeve */
+    box-shadow: 8px 8px 0px #ffc8dd; /* Daha yumuşak gölge */
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .basquiat-card:hover {
+    transform: rotate(-1deg) translateY(-5px);
+    box-shadow: 12px 12px 0px #ffafcc;
+  }
+
+  .basquiat-img {
+    border: 3px solid #2b2d42;
+    background: #fdf0d5;
+    padding: 5px;
+  }
+
+  /* Fiyat Etiketi - Pastel */
+  .price-tag {
+    font-family: 'Rock Salt', cursive;
+    color: #fff;
+    background: #ff0054; /* Canlı ama tatlı bir pembe */
+    padding: 3px 12px;
+    transform: rotate(3deg);
+    display: inline-block;
+    border: 2px solid #2b2d42;
+  }
+
+  nav {
+    border-bottom: 5px solid #ffafcc;
+    background: #a2d2ff !important;
+  }
+
+  .nav-link {
+    color: #2b2d42;
+    font-weight: bold;
+    padding: 5px 15px;
+    transition: 0.3s;
+  }
+
+  .nav-link:hover {
+    background: #ffafcc;
+    color: white;
+    transform: skewX(-5deg);
+  }
+
+  .crown::before {
+    content: "👑";
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 3rem;
+  }
+
+  .btn-raw {
+    border: 3px solid #2b2d42;
+    font-family: 'Permanent Marker', cursive;
+    background: #ffc8dd;
+    color: #2b2d42;
+    box-shadow: 4px 4px 0px #2b2d42;
+  }
+
+  .scratched {
+    text-decoration: line-through;
+    text-decoration-color: #ff0054;
+    text-decoration-thickness: 3px;
+  }
+
+  section {
+    scroll-margin-top: 120px;
+  }
+
+  h2 {
+    scroll-margin-top: 120px;
+  }
+</style>
+</head>
+<body class="mt-0">
+
+<nav class="sticky top-0 z-50">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="flex flex-wrap justify-center space-x-2 py-4">
+      <a href="#hot-coffee" data-tr="SICAK" data-en="HOT" class="nav-link">SICAK</a>
+      <a href="#cold-coffee" data-tr="SOĞUK" data-en="COLD" class="nav-link">SOĞUK</a>
+      <a href="#desserts" data-tr="TATLI" data-en="SWEET" class="nav-link">TATLI</a>
+      <a href="#about" data-tr="BİZ" data-en="US" class="nav-link">BİZ</a>
+    </div>
+  </div>
+</nav>
+
+  <div class="relative m-6 border-8 border-white shadow-xl overflow-hidden group bg-white">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" class="w-full h-80 object-cover opacity-80 group-hover:opacity-100 transition duration-700" alt="Banner">
+    <div class="absolute inset-0 flex flex-col items-center justify-center">
+      <h1 class="text-white text-6xl md:text-8xl font-black crown text-center drop-shadow-[5px_5px_0px_rgba(0,0,0,0.5)]">SWEET CHAOS</h1>
+      <p class="bg-[#ffafcc] text-white px-6 py-2 mt-6 text-xl -rotate-2 font-bold border-2 border-black">PASTEL EXPRESSIONISM</p>
+    </div>
+  </div>
+
+  <div class="flex justify-center space-x-8 my-10">
+    <button id="trBtn" class="btn-raw px-8 py-2 rotate-2 hover:translate-y-1">TR</button>
+    <button id="enBtn" class="btn-raw px-8 py-2 -rotate-2 hover:translate-y-1">ENG</button>
+  </div>
+
+  <section id="hot-coffee" class="max-w-md mx-auto mb-20 px-4">
+    <h2 class="text-4xl font-black mb-10 text-center border-b-4 border-black inline-block w-full pb-2" data-tr="SICAKLAR" data-en="HOT DRINKS">SICAKLAR</h2>
+    <div class="grid gap-12">
+      
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Espresso.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl text-[#2b2d42]">ESPRESSO</h3>
+        <p class="text-center text-gray-600 italic my-2" data-tr="Yoğun aromalı tek shot kahve." data-en="Strong and rich single shot coffee.">Yoğun aromalı tek shot kahve.</p>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺60" data-en="$2.50">₺60</span>
+      </div>
+      
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Latte.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">LATTE</h3>
+        <p class="text-center text-gray-600 italic my-2" data-tr="Sütlü ve yumuşak." data-en="Smooth and milky.">Sütlü ve yumuşak.</p>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺85" data-en="$3.50">₺85</span>
+      </div>
+
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Cappuccino.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">CAPPUCCINO</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺90" data-en="$3.80">₺90</span>
+      </div>
+
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Mocha.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">MOCHA</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺100" data-en="$4.20">₺100</span>
+      </div>
+
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Flat White.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">FLAT WHITE</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺95" data-en="$3.90">₺95</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="cold-coffee" class="max-w-md mx-auto mb-20 px-4">
+    <h2 class="text-4xl font-black mb-10 text-center bg-[#ffc8dd] p-2 border-4 border-black" data-tr="SOĞUKLAR" data-en="ICED ONES">SOĞUKLAR</h2>
+    <div class="grid gap-12">
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Iced Latte.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">ICED LATTE</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺90" data-en="$3.80">₺90</span>
+      </div>
+
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Cold Brew.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">COLD BREW</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺95" data-en="$4.00">₺95</span>
+      </div>
+
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Iced Mocha.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">ICED MOCHA</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺110" data-en="$4.50">₺110</span>
+      </div>
+
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Frappe.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">FRAPPE</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺105" data-en="$4.30">₺105</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="desserts" class="max-w-md mx-auto mb-20 px-4">
+    <h2 class="text-4xl font-black mb-10 text-center border-4 border-dashed border-black" data-tr="TATLI" data-en="SWEETS">TATLI</h2>
+    <div class="grid gap-12">
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Cheesecake.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">CHEESECAKE</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺120" data-en="$4.50">₺120</span>
+      </div>
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Brownie.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">BROWNIE</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺95" data-en="$3.90">₺95</span>
+      </div>
+      <div class="basquiat-card p-6 flex flex-col items-center">
+        <img src="Kruvasan.avif" class="basquiat-img w-52 h-52 mb-4 object-cover">
+        <h3 class="text-3xl">CROISSANT</h3>
+        <span class="price-tag text-xl font-bold mt-2" data-tr="₺70" data-en="$2.80">₺70</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="bg-white py-20 px-6 text-center border-t-8 border-[#ffafcc]">
+    <h2 class="text-5xl font-bold mb-8">SWEET SAMO</h2>
+    <p class="max-w-2xl mx-auto font-mono text-xl leading-relaxed text-gray-700">
+      MINIMALISM IS <span class="scratched">OVER.</span> <br>
+      EVERY CUP IS A REBEL COLOR. <br>
+      DRINK ART. FEEL SWEET.
+      <br><br>
+      KAHVE BİR TUVALDİR, SEN İSE BİR SANATÇI. <br>
+      SAMO'YA HOŞ GELDİN.
+    </p>
+  </section>
+
+  <footer class="py-12 bg-[#a2d2ff] text-center border-t-4 border-black">
+    <p class="text-xl font-black">CROWN THE CITY 👑 2026</p>
+  </footer>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const trBtn = document.getElementById('trBtn');
+    const enBtn = document.getElementById('enBtn');
+    const elements = document.querySelectorAll('[data-tr]');
+
+    function setLang(lang) {
+      elements.forEach(el => {
+        const text = el.getAttribute(`data-${lang}`);
+        if (text) el.textContent = text;
+      });
+
+      if (lang === 'tr') {
+        trBtn.style.background = '#ff0054'; trBtn.style.color = '#fff';
+        enBtn.style.background = '#ffc8dd'; enBtn.style.color = '#2b2d42';
+      } else {
+        enBtn.style.background = '#ff0054'; enBtn.style.color = '#fff';
+        trBtn.style.background = '#ffc8dd'; trBtn.style.color = '#2b2d42';
+      }
+    }
+
+    trBtn.addEventListener('click', () => setLang('tr'));
+    enBtn.addEventListener('click', () => setLang('en'));
+    setLang('tr');
+  });
+</script>
+
+</body>
+</html>
